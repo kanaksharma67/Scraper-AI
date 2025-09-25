@@ -97,6 +97,9 @@ source .venv/bin/activate   # On Windows: .venv\Scripts\activate
 # 4. Install all required Python libraries
 pip install -r requirements.txt
 
+# 5. Make .env file and store Gemini api key their
+GEMINI_API_KEY="API_KEY_HERE"
+
 # 5. Install Playwright's browser drivers (Chromium, Firefox, WebKit)
 playwright install
 \`\`\`
